@@ -172,3 +172,6 @@ Drive > Calendario Redes > Semana 23-29 nov 2026: carpetas "Vie 27 - BLACK GITAN
 - Dom 29: reel 12 s (clips Sept 3304, 3295 p1, 3259 p1, 7874 p2) · A "Hasta esta noche." (7241) · B interactiva "¿Cuál te llevás?" (7398) · testimonio IMG_8245 "Los hace únicos." (comentario IG recortado) + copy.docx.
 - Testimonios usados (sumar): IMG_8519, IMG_8274, IMG_8245. Quedan sin usar: IMG_8292 (comentario genérico de jeans), 8243, 2132, 2056, 1984, 1985, 1944, 1904, 1557, 1555, 1556, 1476, 1475, 1505, 1551, 1554, 1553, 1550, 1477, 1552, 1549, 1474, 1479 y otras.
 - Layout historias testimonio: stack centrado dentro de y 540–3100 (a 2160×3840) para respetar zonas inviolables.
+
+## Beneficio nuevo (dueño, 29/11/2026): ENVÍO GRATIS + PRIMER CAMBIO GRATIS en cada compra
+Pedido: 1 historia + 1 reel + 1 post. Hecho (Drive > Calendario Redes > "Beneficio - Envío gratis y primer cambio gratis"): historia (Sofi 7357, panel marrón tinta, cinta fucsia) · reel 12 s (clips Sept 3312 p2, 3258 p3, 3271 p2, 3295 p3) · post carrusel 3 láminas (Sofi 7310, 7402, 7263) · 2 copys .docx. PENDIENTE de verificar con el dueño: ¿envío gratis en todas las compras o con mínimo? ¿todo el país? plazo/condiciones del cambio; no mezclar con BLACK GITANA ni escribir "Black Friday".
