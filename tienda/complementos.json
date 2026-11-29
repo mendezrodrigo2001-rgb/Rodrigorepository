@@ -1,18 +1,19 @@
 {
- "nota": "Productos aprobados para \"Completalo con\" (buenas fotos). Se actualiza sin republicar el diseno.",
+ "nota": "Todos los productos visibles de la tienda para \"Completalo con\". Los accesorios se muestran primero. Se actualiza sin republicar el diseno.",
  "pairs": [
   {
    "u": "/accesorios/cintos/",
    "cat": "/accesorios/cintos/",
    "keys": [
+    "/productos/faja-negra-hebilla-flores",
     "/productos/cinto-negro-brillo-plata-tr9os",
     "/productos/faja-circulos-basica-negro",
     "/productos/cinto-ovalo-labrado-marron",
     "/productos/cinto-eco-c-botas-texas-marron",
     "/productos/cinto-fajagamuza-fleco-marron",
     "/productos/cinto-faja-eco-corazon-negro",
+    "/productos/cinto-metal-cordon-hojas",
     "/productos/faja-cuadrados-con-tacha-blanco",
-    "/productos/faja-negra-hebilla-flores",
     "/productos/faja-corazon-y-circulo-negro",
     "/productos/faja-peltre-heb-triangulo",
     "/productos/cinto-negro-arandelas-plateada"
@@ -23,6 +24,7 @@
    "cat": "/accesorios/cintos/",
    "keys": [
     "/productos/cinto-bordo-arandelas-plateado",
+    "/productos/cinto-cuerito-ng-heb-print",
     "/productos/faja-negra-hebilla-triangular",
     "/productos/faja-print-c-tachas-plateada",
     "/productos/faja-plata-doble-heb",
@@ -31,6 +33,7 @@
     "/productos/faja-bordo-heb-dorada",
     "/productos/cinto-circulos-plata",
     "/productos/cinto-print-c-tachas-doradas",
+    "/productos/cinto-metal-mono",
     "/productos/cinto-faja-lurex-negro"
    ]
   },
@@ -44,7 +47,164 @@
     "/productos/cinto-rafia",
     "/productos/cinto-faja-heb-strass-blanco",
     "/productos/cinto-rafia-h-dorada-suela",
-    "/productos/cinto-frunce-suela-dorada"
+    "/productos/bijoutery-cinto-strass-dorado",
+    "/productos/cinto-frunce-suela-dorada",
+    "/productos/cinto-jean-azul",
+    "/productos/cinto-metal-elastizado",
+    "/productos/faja-hebilla-strass"
+   ]
+  },
+  {
+   "u": "/accesorios/gorras/",
+   "cat": "/accesorios/gorras/",
+   "keys": [
+    "/productos/boina-negra-hebilla-dirza",
+    "/productos/gorra-piluso-negro-liso",
+    "/productos/gorra-yute-negro",
+    "/productos/gorra-piluso-beige-liso",
+    "/productos/gorra-piluso-tribales-negro",
+    "/productos/gorro-charol-bordo",
+    "/productos/gorro-charol-negro",
+    "/productos/gorra-pano-verde",
+    "/productos/gorra-icon-verde",
+    "/productos/gorra-la-turquesa",
+    "/productos/gorra-ny-roja",
+    "/productos/gorra-ny-blanca"
+   ]
+  },
+  {
+   "u": "/accesorios/gorras/?page=2",
+   "cat": "/accesorios/gorras/",
+   "keys": [
+    "/productos/gorra-gitana-borravino",
+    "/productos/gorra-gitana-azul-marino",
+    "/productos/gorra-escocesa-marron",
+    "/productos/gorra-escocesa-bordo",
+    "/productos/gorra-pano-marron-claro",
+    "/productos/gorra-pano-gris-oscuro",
+    "/productos/gorra-eco-cuero-bordo",
+    "/productos/gorra-eco-cuero-marron",
+    "/productos/gorra-eco-cuero-negro",
+    "/productos/gorra-nevada-negra",
+    "/productos/gorra-nevada-azul"
+   ]
+  },
+  {
+   "u": "/accesorios/collares/",
+   "cat": "/accesorios/collares/",
+   "keys": [
+    "/productos/accesorio-corbata-marron-qyvqu",
+    "/productos/collar-pechera-cadenas-con-flecos-dorado",
+    "/productos/collar-largo-sol-y-nacar-dorado",
+    "/productos/collar-largo-libelula-y-flores-plateado",
+    "/productos/collar-gamuza-y-cadena-arabe-negro",
+    "/productos/collar-cadena-eslabones-dobles-plateado-brillante",
+    "/productos/collar-doble-cadena-dije-gota-con-aros-plateado",
+    "/productos/collar-doble-cadena-dije-flor-grande-plateado",
+    "/productos/collar-largo-argolla-marron",
+    "/productos/collar-largo-argolla-bordo",
+    "/productos/collar-largo-argolla-animal-print-dorado",
+    "/productos/collar-largo-dije-cuadrado-negro"
+   ]
+  },
+  {
+   "u": "/jeans/",
+   "cat": "/jeans/",
+   "keys": [
+    "/productos/oxfordtequila",
+    "/productos/jean-quito",
+    "/productos/oxfordjersey",
+    "/productos/jean-oxford-rio",
+    "/productos/chupin-ottawa-4xzlj",
+    "/productos/recto-sol-1y0f0",
+    "/productos/sofi",
+    "/productos/oxfordinter",
+    "/productos/oxfordburdeos",
+    "/productos/chupin-holanda-wgbsn",
+    "/productos/camboyamom",
+    "/productos/jean-filadelfia"
+   ]
+  },
+  {
+   "u": "/jeans/?page=2",
+   "cat": "/jeans/",
+   "keys": [
+    "/productos/jean-ginebra",
+    "/productos/wideleg-saturno",
+    "/productos/oxford-milka-4w5y7",
+    "/productos/jean-sidney",
+    "/productos/chupin-ghana-8anru",
+    "/productos/jean-tulum",
+    "/productos/jean-toronto",
+    "/productos/jean-australia",
+    "/productos/oxfordmilan",
+    "/productos/jean-lima",
+    "/productos/jean-grey",
+    "/productos/jean-qatar"
+   ]
+  },
+  {
+   "u": "/jeans/?page=3",
+   "cat": "/jeans/",
+   "keys": [
+    "/productos/jean-indiana",
+    "/productos/jean-texas",
+    "/productos/baggy-mia-1k44k",
+    "/productos/wideleggary",
+    "/productos/engomado-arizona-8dgdy",
+    "/productos/recto-star",
+    "/productos/jean-recto-mercurio",
+    "/productos/jeans-joy-wideleg",
+    "/productos/tilcara-wideleg",
+    "/productos/estrella-wideleg",
+    "/productos/perlawideleg",
+    "/productos/chiprewideleg"
+   ]
+  },
+  {
+   "u": "/jeans/?page=4",
+   "cat": "/jeans/",
+   "keys": [
+    "/productos/chupin-aspen-wy10l",
+    "/productos/chupin-washington-hiyrm",
+    "/productos/chupin-venecia-ednf8",
+    "/productos/tribalwideleg",
+    "/productos/oxfordluna",
+    "/productos/oxforddubai",
+    "/productos/nevadawideleg",
+    "/productos/momestambul",
+    "/productos/modenawideleg",
+    "/productos/manchesterwideleg",
+    "/productos/chupin-houston-wo415",
+    "/productos/chupin-derby-7yyrw"
+   ]
+  },
+  {
+   "u": "/jeans/?page=5",
+   "cat": "/jeans/",
+   "keys": [
+    "/productos/chupin-bruselas",
+    "/productos/jean-colorado",
+    "/productos/jean-bari",
+    "/productos/jean-amalfi",
+    "/productos/jean-memphis",
+    "/productos/jean-harley",
+    "/productos/jean-jazmin",
+    "/productos/jean-reno",
+    "/productos/jean-tampa",
+    "/productos/jean-charleston",
+    "/productos/jean-cairo",
+    "/productos/jean-tokio"
+   ]
+  },
+  {
+   "u": "/jeans/?page=6",
+   "cat": "/jeans/",
+   "keys": [
+    "/productos/jean-paris",
+    "/productos/jean-chicago",
+    "/productos/oxfordmontreal",
+    "/productos/wide-leg-alaska-0c1la"
    ]
   },
   {
@@ -56,26 +216,14 @@
     "/productos/eco-cuero-rocky-negra-h70hz",
     "/productos/eco-cuero-cinto-marron-1bulp",
     "/productos/eco-cuero-negra-1nqde",
-    "/productos/campera-reversible-15eub",
     "/productos/campera-eco-cuero-cinto-negro-1gs7o"
    ]
   },
   {
-   "u": "/buzos-y-sweaters/",
-   "cat": "/buzos-y-sweaters/",
+   "u": "/remera/",
+   "cat": "/remera/",
    "keys": [
-    "/productos/buzo-animal-print-awm4x"
-   ]
-  },
-  {
-   "u": "/camisacos/",
-   "cat": "/camisacos/",
-   "keys": [
-    "/productos/camisaco-escoces-1c6xw",
-    "/productos/camisaco-cuadrille-113ix",
-    "/productos/camisaco-c-corderito-1cw1k",
-    "/productos/camisaco-bolsillos-18bf2",
-    "/productos/lenadora-marron-1ah73"
+    "/productos/manga-larga-cuello-u-1hxh3"
    ]
   },
   {
@@ -113,49 +261,6 @@
     "/productos/short-egipto-b5ttu",
     "/productos/short-orion-184yc",
     "/productos/short-emily-vkr0t"
-   ]
-  },
-  {
-   "u": "/accesorios/gorras/",
-   "cat": "/accesorios/gorras/",
-   "keys": [
-    "/productos/boina-negra-hebilla-dirza"
-   ]
-  },
-  {
-   "u": "/accesorios/collares/",
-   "cat": "/accesorios/collares/",
-   "keys": [
-    "/productos/collar-largo-dije-cuadrado-negro",
-    "/productos/collar-largo-argolla-animal-print-dorado",
-    "/productos/collar-largo-argolla-bordo",
-    "/productos/collar-largo-argolla-marron",
-    "/productos/collar-doble-cadena-dije-flor-grande-plateado",
-    "/productos/collar-doble-cadena-dije-gota-con-aros-plateado",
-    "/productos/collar-cadena-eslabones-dobles-plateado-brillante",
-    "/productos/collar-gamuza-y-cadena-arabe-negro",
-    "/productos/collar-largo-libelula-y-flores-plateado",
-    "/productos/collar-largo-sol-y-nacar-dorado",
-    "/productos/collar-pechera-cadenas-con-flecos-dorado",
-    "/productos/accesorio-corbata-marron-qyvqu"
-   ]
-  },
-  {
-   "u": "/accesorios/collares/?page=2",
-   "cat": "/accesorios/collares/",
-   "keys": [
-    "/productos/collar-largo-dije-cuadrado-negro",
-    "/productos/collar-largo-argolla-animal-print-dorado",
-    "/productos/collar-largo-argolla-bordo",
-    "/productos/collar-largo-argolla-marron",
-    "/productos/collar-doble-cadena-dije-flor-grande-plateado",
-    "/productos/collar-doble-cadena-dije-gota-con-aros-plateado",
-    "/productos/collar-cadena-eslabones-dobles-plateado-brillante",
-    "/productos/collar-gamuza-y-cadena-arabe-negro",
-    "/productos/collar-largo-libelula-y-flores-plateado",
-    "/productos/collar-largo-sol-y-nacar-dorado",
-    "/productos/collar-pechera-cadenas-con-flecos-dorado",
-    "/productos/accesorio-corbata-marron-qyvqu"
    ]
   }
  ]
