@@ -1,4 +1,4 @@
-# Análisis de competencia (tarea programada UNA VEZ POR SEMANA: lunes 18:57 hora Argentina; cambio pedido por el dueño el 27/11/2026)
+# Análisis de competencia — CANCELADO por el dueño el 29/11/2026 (la tarea programada está pausada; se puede reactivar si lo pide)
 
 **Objetivo (pedido del dueño 23/11/2026):** ver qué le funciona a la competencia, mejorarlo y replicarlo con la identidad de Gitana (premium, natural, experiencia/identidad; sin copiar piezas ni textos).
 
