@@ -48,34 +48,6 @@
    ]
   },
   {
-   "u": "/accesorios/collares/",
-   "cat": "/accesorios/collares/",
-   "keys": [
-    "/productos/collar-pechera-cadenas-con-flecos-dorado",
-    "/productos/collar-cadena-eslabones-dobles-plateado-brillante",
-    "/productos/collar-choker-gamuza-corazones-marron"
-   ]
-  },
-  {
-   "u": "/accesorios/collares/?page=2",
-   "cat": "/accesorios/collares/",
-   "keys": [
-    "/productos/collar-choker-gamuza-circulo-y-borlas-marron",
-    "/productos/collar-choker-estrella-de-mar-y-caracoles",
-    "/productos/collar-choker-caracol-mostacillas-plateado",
-    "/productos/collar-choker-cadena-dijes-marinos-turquesa",
-    "/productos/collar-choker-cadena-dijes-marinos-plateado",
-    "/productos/collar-choker-dije-dragon-marron"
-   ]
-  },
-  {
-   "u": "/accesorios/collares/?page=3",
-   "cat": "/accesorios/collares/",
-   "keys": [
-    "/productos/collar-cadena-dije-corona-dorado"
-   ]
-  },
-  {
    "u": "/camperas/",
    "cat": "/camperas/",
    "keys": [
@@ -148,6 +120,42 @@
    "cat": "/accesorios/gorras/",
    "keys": [
     "/productos/boina-negra-hebilla-dirza"
+   ]
+  },
+  {
+   "u": "/accesorios/collares/",
+   "cat": "/accesorios/collares/",
+   "keys": [
+    "/productos/collar-largo-dije-cuadrado-negro",
+    "/productos/collar-largo-argolla-animal-print-dorado",
+    "/productos/collar-largo-argolla-bordo",
+    "/productos/collar-largo-argolla-marron",
+    "/productos/collar-doble-cadena-dije-flor-grande-plateado",
+    "/productos/collar-doble-cadena-dije-gota-con-aros-plateado",
+    "/productos/collar-cadena-eslabones-dobles-plateado-brillante",
+    "/productos/collar-gamuza-y-cadena-arabe-negro",
+    "/productos/collar-largo-libelula-y-flores-plateado",
+    "/productos/collar-largo-sol-y-nacar-dorado",
+    "/productos/collar-pechera-cadenas-con-flecos-dorado",
+    "/productos/accesorio-corbata-marron-qyvqu"
+   ]
+  },
+  {
+   "u": "/accesorios/collares/?page=2",
+   "cat": "/accesorios/collares/",
+   "keys": [
+    "/productos/collar-largo-dije-cuadrado-negro",
+    "/productos/collar-largo-argolla-animal-print-dorado",
+    "/productos/collar-largo-argolla-bordo",
+    "/productos/collar-largo-argolla-marron",
+    "/productos/collar-doble-cadena-dije-flor-grande-plateado",
+    "/productos/collar-doble-cadena-dije-gota-con-aros-plateado",
+    "/productos/collar-cadena-eslabones-dobles-plateado-brillante",
+    "/productos/collar-gamuza-y-cadena-arabe-negro",
+    "/productos/collar-largo-libelula-y-flores-plateado",
+    "/productos/collar-largo-sol-y-nacar-dorado",
+    "/productos/collar-pechera-cadenas-con-flecos-dorado",
+    "/productos/accesorio-corbata-marron-qyvqu"
    ]
   }
  ]
