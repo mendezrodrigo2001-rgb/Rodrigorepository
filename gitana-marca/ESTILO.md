@@ -1,3 +1,14 @@
+# ESTILO PREFERIDO DEL DUEÑO (29/11/2026) — VIGENTE PARA TODO LO NUEVO
+Referencia: post "Cuatro looks, una sesión." (portada de carrusel, ~2,5K vistas). Lo que se ve en la pieza:
+- **Foto a sangre** (sin marco ni recuadro), pared clara, modelo mirando a cámara o apenas de costado, **ojos abiertos**.
+- **Logo Gitana** (script magenta) arriba a la izquierda, chico. (Si no hay archivo del logo, usar "Gitana Jeans" en Gelasio Bold magenta #EA2C85; pedir el logo al dueño.)
+- **Kicker** en mayúsculas espaciadas, serif liviana, blanco al ~70 %, justo arriba del titular (ej. "SESIÓN NUEVA").
+- **Titular** blanco, **Gelasio Bold** muy grande, 2 líneas, alineado a la izquierda con margen generoso, en oración con punto final ("Cuatro looks, una sesión."), sombra suave.
+- **Regla fucsia corta** (≈85 px × 5 px, #EA2C85) debajo del titular y una línea chica en serif blanca ("Deslizá").
+- **Degradé oscuro sutil** solo abajo para que el blanco se lea; la foto se ve limpia arriba.
+- Poco texto, mucho aire, el producto (jean) completo o a cintura–muslo visible; nunca tapar cara ni jean con el texto.
+Regla: es el estilo POR DEFECTO de posts, carruseles, portadas y historias de ahora en más. Excepción vigente: para el beneficio "envío y primer cambio gratis" el dueño pidió versión CLARA (velo crema + texto tinta/fucsia, 29/11); si quiere unificar todo a este estilo, avisar. Reemplaza lo anterior de borde magenta/Playfair cursiva para lo que se cree desde hoy.
+
 # FUENTE VIGENTE (decisión 14/10/2026, reemplaza todo lo anterior sobre tipografía)
 **Gelasio Bold** (`fonts/Gelasio-Bold.ttf`, licencia OFL) para TODO: títulos, firma y datos. Sin cursiva. Reemplaza a Playfair Display.
 Texto sobre fotos: relleno magenta `#EA2C85` + borde blanco fino (2-3 px sobre 1080 de ancho). Sobre fondo magenta `#EA2C85`: texto crema `#F6EEE3`.
