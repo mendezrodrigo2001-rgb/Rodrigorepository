@@ -196,3 +196,7 @@ Pedido: 1 historia + 1 reel + 1 post. Hecho (Drive > Calendario Redes > "Benefic
 - 1_bermuda_celeste.mp4: video real IMG_4374 (Sofi Nov), 2× cámara lenta (minterpolate), 6 s.
 - 2_short_pollera_leon.mp4: foto León animada con zoom suave, 6.3 s.
 - Subidos (versión liviana 540p) a Drive "Clips limpios para historias". Los MOV pesados de Sofi Nov (47–64 MB) no son descargables: si se quieren más clips de short/pollera, pedir copias livianas (≤10 MB).
+
+## 30/11/2026 — Historia testimonio
+- IMG_8243 (respuesta a historia de IG: "Yo empecé a usarlo a los 13 años. Tengo 29… a gitana no hay con qué compararlos"), titular "Desde los 13.", nombre y encabezado tapados. Fondo fucsia, layout testi (2160×3840).
+- Testimonios usados (sumar): IMG_8243. Sin usar: IMG_2132 (envío rapidísimo), 8292, 2056, 1984, etc.
