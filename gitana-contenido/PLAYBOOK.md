@@ -237,3 +237,10 @@ Drive: Calendario Redes > "Semana 1-5 dic 2026" > Mar 1 / Mié 2 / Jue 3 / Vie 4
 
 ## 01/12/2026 (noche, 3) — Logo real en martes y viernes
 - Carrusel del martes (4 láminas) y viernes (5 láminas + historias A/B) regenerados con el logo real en blanco (reemplaza el logo de texto "Gitana / JEANS") y un degradé leve arriba para que se lea; subidos a Drive con sufijo _v2 (Mar 1 y Vie 4). Los archivos anteriores quedan en Drive para que los borre el dueño (no autorizó papelera). Testimonios sin cambios.
+
+## 01/12/2026 (noche, 4) — REGLA: el dueño PROGRAMA todo desde el planificador de Meta (Business Suite)
+- Consecuencia para producir: el planificador NO permite (fuentes: guías de Sprout, SocialPilot, Lilach Bullock, Buffer; no es documentación oficial de Meta, verificar) encuestas, preguntas, cuestionarios, deslizadores, cuenta regresiva, música ni sticker de link en historias. Texto y stickers básicos sí, pero lo mejor es que **todo el texto/logo vaya horneado en el archivo**.
+- Por eso: NO diseñar historias que dependan de sticker interactivo ("Votá", "Agregá encuesta"). Usar "Respondé esta historia" / "Respondé con un número" (llega por mensaje directo, no necesita sticker). Sin sticker de link: las historias no llevan CTA de link.
+- Entregar archivos publicables: MP4 H.264 con pista de audio en silencio (AAC), historias 1080×1920, reels 9:16 (en Drive 720p por el límite de ~3 MB; 1080p por chat), imágenes de historia 2160×3840, carruseles 1440×1800 (4:5). Música: se agrega desde la app al publicar, no desde el planificador.
+- Cada Word de copy lleva ahora la sección "Para programar en Meta Business Suite". Historia B del miércoles rehecha sin encuesta ("Respondé con un número: 1, 2 o 3+"). Archivos en Drive con sufijo PROGRAMAR.
+- Pendiente de verificar con el dueño: que su cuenta pueda programar historias desde el planificador (la ayuda de Meta menciona requisitos de cuenta/suscripción) y si puede etiquetar personas en reels desde ahí.
