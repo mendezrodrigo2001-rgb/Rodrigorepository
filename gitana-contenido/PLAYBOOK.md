@@ -215,3 +215,8 @@ Drive: Calendario Redes > "Semana 1-5 dic 2026" > Mar 1 / Mié 2 / Jue 3 / Vie 4
 - Vie 4 EDUCATIVO/EXPERIENCIA: carrusel 5 láminas "Comprar online sin dudas" (7386, 7390, 7373, 7406, 7361; envío gratis, primer cambio gratis, WhatsApp) · A "Viernes de plan. ¿Con qué jean salís?" (Ottawa) · B "Gracias por esta semana." (Luna) · testimonio IMG_1984 "Bellísimo."
 - Testimonios usados (sumar): IMG_2132, IMG_8292, IMG_2056, IMG_1984. Pendiente confirmar con el dueño: nombres de modelo (no escritos) y que 7338 sea un recto (no bootcut).
 - Pie de captions actualizado: sin 15% off; "Envío gratis a todo el país. Primer cambio gratis (30 días, prenda sin uso y con etiqueta)."
+
+## 01/12/2026 — Corrección del dueño: DIVERSIDAD de fuentes y "a veces un simple clip basta"
+- Feedback: la semana 1-5 dic usaba casi todo Sofi Nov 2026 (misma carpeta/modelo). Regla: mezclar modelos y carpetas (celu-maru, Mica Barrientos, Fio Berlin, Fotos Sofi 2026, Sofi Nov) dentro de la misma semana; y en historias un clip simple con texto corto alcanza.
+- Rehecho: Mar 1 historias A/B → clips celu-maru (vid/sel2, vid/c4). Mié 2 reel → clips celu-maru (q2, c2) + Mica (Calce 1, Cuerpo 2); historia A clip Mica "Sentadilla" (cámara lenta 2×, "Probalo en movimiento"); B clip celu-maru "¿Jean claro u oscuro?". Jue 3 carrusel con cuadros de video (celu-maru, Fio Berlin) y historias en clip (Mica "Cintura", celu-maru sel1). Los clips de Mica/Fio tenían voz: se usan sin audio; etiquetar a Mica Barrientos / Fio Berlin.
+- Drive: se reemplazaron los archivos de Mar/Mié/Jue (los anteriores quedaron en la papelera). Feed del martes (Sofi 7194/7204/7214/7215) y testimonios sin cambios.
