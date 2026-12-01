@@ -200,3 +200,9 @@ Pedido: 1 historia + 1 reel + 1 post. Hecho (Drive > Calendario Redes > "Benefic
 ## 30/11/2026 — Historia testimonio
 - IMG_8243 (respuesta a historia de IG: "Yo empecé a usarlo a los 13 años. Tengo 29… a gitana no hay con qué compararlos"), titular "Desde los 13.", nombre y encabezado tapados. Fondo fucsia, layout testi (2160×3840).
 - Testimonios usados (sumar): IMG_8243. Sin usar: IMG_2132 (envío rapidísimo), 8292, 2056, 1984, etc.
+
+## 01/12/2026 — Ads TOFU shorts/bermudas/polleras + Sheet de ideas
+- Ads TOFU (sin fondo crema: foto a pantalla completa + titular blanco): reel 10 s "No eras vos. Era el calce." (ángulo inseguridad), estático 1 (inseguridad, pollera León), estático 2 "Hace calor. Vestite igual." (calor), carrusel A (inseguridad), carrusel B "Cambiá el uniforme" (rutina). Regla del dueño: cada pieza ataca un dolor/ángulo distinto (problema, emoción, historia).
+- Cargado en el Sheet "Copia de Creador de Ideas de contenido Publicitario" (tabs "Busqueda de contenido" y "Testeos", estado Idea) y en Drive: carpeta "Ads TOFU - Shorts, bermudas y polleras" dentro de Calendario Redes.
+- Corrección: el clip "1_bermuda_celeste" de 29/11 en realidad es un jean largo bicolor (IMG_4374), no una bermuda. Pendiente reemplazarlo con clip real de bermuda/short.
+- Drive create_file: para subir imágenes usar contentMimeType + disableConversionToGoogleType=true; con mimeType se convierten en Google Docs vacíos.
