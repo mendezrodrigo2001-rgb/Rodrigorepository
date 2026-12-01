@@ -206,3 +206,12 @@ Pedido: 1 historia + 1 reel + 1 post. Hecho (Drive > Calendario Redes > "Benefic
 - Cargado en el Sheet "Copia de Creador de Ideas de contenido Publicitario" (tabs "Busqueda de contenido" y "Testeos", estado Idea) y en Drive: carpeta "Ads TOFU - Shorts, bermudas y polleras" dentro de Calendario Redes.
 - Corrección: el clip "1_bermuda_celeste" de 29/11 en realidad es un jean largo bicolor (IMG_4374), no una bermuda. Pendiente reemplazarlo con clip real de bermuda/short.
 - Drive create_file: para subir imágenes usar contentMimeType + disableConversionToGoogleType=true; con mimeType se convierten en Google Docs vacíos.
+
+## Semana 1–5 dic 2026 (producido 01/12) — Mar a Vie, menos venta, más historia/educativo
+Drive: Calendario Redes > "Semana 1-5 dic 2026" > Mar 1 / Mié 2 / Jue 3 / Vie 4 (feed + historias A/B + testimonio + copy .docx). Estilo preferido (foto a sangre + titular blanco Gelasio).
+- Mar 1 EDITORIAL: carrusel 4 láminas "Al que siempre volvés" (Sofi 7194, 7204, 7214, 7215) · A pregunta "¿Cuál es el jean al que siempre volvés?" (Lima) · B "Tres preguntas que ayudan" (Saturno) · testimonio IMG_2132 "Antes de lo esperado."
+- Mié 2 UGC/REEL: reel 12,7 s "Una semana con tu jean" (clips celu-maru: recto oscuro, chupín claro, wide gris, calle con bolsa; arranca en 0,4 s por el fundido del clip) · A split Recto vs Wide leg (7338/7247) · B split Short vs Bermuda (Liverpool/Luna) · testimonio IMG_8292 "Quince años después." (comentario IG; no confirmado que sea clienta).
+- Jue 3 EDUCATIVO: carrusel 5 láminas "Recto, wide leg o baggy" (7402, 7338, 7259, 7310, 7357; texto arriba en 2–4 para ver la forma) · A "Que el jean sea el protagonista" (Lima) · B "No hace ruido." (Holanda) · testimonio IMG_2056 "El calce de la publicidad."
+- Vie 4 EDUCATIVO/EXPERIENCIA: carrusel 5 láminas "Comprar online sin dudas" (7386, 7390, 7373, 7406, 7361; envío gratis, primer cambio gratis, WhatsApp) · A "Viernes de plan. ¿Con qué jean salís?" (Ottawa) · B "Gracias por esta semana." (Luna) · testimonio IMG_1984 "Bellísimo."
+- Testimonios usados (sumar): IMG_2132, IMG_8292, IMG_2056, IMG_1984. Pendiente confirmar con el dueño: nombres de modelo (no escritos) y que 7338 sea un recto (no bootcut).
+- Pie de captions actualizado: sin 15% off; "Envío gratis a todo el país. Primer cambio gratis (30 días, prenda sin uso y con etiqueta)."
